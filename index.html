@@ -1,0 +1,15 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Afterglow • Solana market study</title>
+<link rel=stylesheet href=style.css>
+<header><b><i>✦</i> Afterglow</b><span>MARKET STUDIES &nbsp; / &nbsp; 01</span><button id=how>Methodology ›</button></header>
+<main>
+<div id=stamp></div>
+<h1>Did the volume last?</h1>
+<p id=lead></p>
+<section><article><div class=over>PRICE LEADERS &nbsp; / &nbsp; 24H</div><h2 id=ratio></h2><div id=story></div><div id=grid></div></article>
+<aside><h3>Explore the sample</h3><div id=choices></div><small>One square per pool. Select a group to filter the table.</small></aside></section>
+<footer><a href="https://www.coingecko.com/en/api/">CoinGecko API</a> · <a href="https://www.geckoterminal.com/solana/pools">GeckoTerminal</a> · Snapshot study · Pool names are unverified.</footer>
+<div class=tools><h3 id=count></h3><input id=q type=search placeholder="Find pair or DEX" aria-label="Find pair or DEX"><select id=sort aria-label="Sort pools"><option value=m>Fastest pace</option><option value=v>Most volume</option><option value=e>Best vs SOL</option><option value=l>Most liquidity</option></select><button id=save>CSV +</button></div>
+<div class=scroll><table><thead><tr><th>Pair / venue<th>24h volume<th>Last hour<th>Hourly pace<th>24h vs SOL<th>Reserve</thead><tbody id=rows></tbody></table></div>
+<footer>Click a pair to inspect the calculation. Figures are indicative. No token affiliation or endorsement is implied.</footer></main>
+<dialog><form method=dialog><button>Close ×</button></form><div id=detail></div></dialog>
+<script src=data/report.js></script><script src=app.js></script></html>
